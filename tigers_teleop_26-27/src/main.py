@@ -16,7 +16,7 @@ motorBR = Motor(Ports.PORT3,  GearSetting.RATIO_6_1, False)  # back-right
 motorML = Motor(Ports.PORT8, GearSetting.RATIO_6_1, True)   # mid-left
 motorMR = Motor(Ports.PORT2,  GearSetting.RATIO_6_1, False)  # mid-right
 
-elevationL = Motor(Ports.PORT5, GearSetting.RATIO_6_1, True)
+elevationL = Motor(Ports.PORT4, GearSetting.RATIO_6_1, True)
 elevationR = Motor(Ports.PORT6, GearSetting.RATIO_6_1, False)
 
 rotationMotor = Motor(Ports.PORT11,  GearSetting.RATIO_6_1, False) 
@@ -70,8 +70,8 @@ from vex import *
 #VARIABLES
 
 #The drivetrain will turn at this % velocity until changed by pressing x
-startingTurnVelocity = 30 #default is 20
-otherTurnVelocity = 35
+startingTurnVelocity = 50 #default is 20
+otherTurnVelocity = 55
 
 a = 38 #quadratic
 b = 60 #linear
